@@ -1,4 +1,4 @@
-# CSCE1014 - Hochstetler
+# CSCE1015
 Assignment repository for UNT CSCE1015
 ## EUID
 aqb0010
